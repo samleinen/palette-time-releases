@@ -2,5 +2,14 @@
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
     <title>Palette Time</title>
+    <item>
+      <title>Palette Time 1.0</title>
+      <pubDate>Fri, 18 Dec 2026 20:29:07 GMT</pubDate>
+      <sparkle:version>101</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>First release. See how you spent your day, by job or by kind of work, without starting a timer.</p>]]></description>
+      <enclosure url="https://github.com/samleinen/palette-time-releases/releases/download/v1.0/Palette-Time-1.0.dmg" sparkle:edSignature="wRAJfwdsH3bVpp/316QWjkInOtFSvil4tfDjvSKd8IvZoMmi0DFnDkMuvqv+6tlB2CcmqDLCss/82cCOCrIfAQ==" length="9081587" type="application/octet-stream"/>
+    </item>
   </channel>
 </rss>
